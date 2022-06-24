@@ -1,3 +1,6 @@
+
+![grass-label-abstract-design-square-icon-vector-20429803](https://user-images.githubusercontent.com/79765316/175575459-745a4c96-f56b-4ec6-9a4e-01d9afee022f.jpg)
+
 # What do we have to do?
 
 * _Приложение для заядлых или только начинающих садоводов, которое поможет вам ухаживать за вашим растениями,_
