@@ -1,5 +1,18 @@
-# Welcome to the labrabota10t1-yakimovich_plants wiki!
+# What do we have to do?
 
+_Постоянно работающий музыкальный салон продает компакт-диски с записями_
+_определенных исполнителей, поступающие от различных компаний-производителей._
+Управление салона владеет информацией:
+* о компакт-дисках: код компакта, дата изготовления, компания-производитель, цена одного
+компакта;
+* об исполнителях музыкальных произведений: название музыкального произведения, автор,
+исполнитель, код компакта;
+* о поступлении и продаже компактов: дата операции, код операции (поступление или
+продажа), код компакта, количество экземпляров.
+Покупатель может узнать информацию о компакт-дисках по определенным параметрам.
 
-![image](https://user-images.githubusercontent.com/75885906/175345030-4f91e180-13e2-43e7-af8a-71f027eae12a.png)
-
+# Other sections
+* ## [Схема базы данных ](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Data-base)
+* ## [Макеты интерфейса приложения](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Files-Diagram)
+* ## [Презентация проекта](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Presentation)
+* ## [Функциональные требования](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Requirements)
