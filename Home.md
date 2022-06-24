@@ -7,7 +7,7 @@ _подсказав наилучшие условия для их выращив
 _от числа всех растений, добавленных в приложение._
 
 # Other sections
-* ## [Схема базы данных](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Data-base)
+* ## [Диаграммы](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Diagrams)
 * ## [Макеты интерфейса приложения](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Interface-schemes)
 * ## [Презентация проекта](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Presentation)
 * ## [Функциональные требования](https://github.com/fpmi-tp2022/labrabota10t1-yakimovich_plants/wiki/Requirements)
