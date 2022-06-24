@@ -1,4 +1,4 @@
-# Files diagram
+# Interface schemes
 ### **PlantsCollection Scheme**
 
 
